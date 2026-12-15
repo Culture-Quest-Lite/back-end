@@ -84,8 +84,8 @@ Time-based work runs on scheduled jobs: weekly leaderboard reset, voucher, partn
 
 PostgreSQL with the PostGIS extension, **39 tables** grouped by domain.
 
-![Physical ERD](docs/erd.png)
-
+[![Physical ERD](docs/erd.png)
+](https://app.diagrams.net/#G17i2JYB1rzHuXSxJSVlbu26fRJLC2Lqxe#%7B%22pageId%22%3A%22u6paaT1F_XTcOeAZGZjl%22%7D)
 ### Tables by domain
 
 | Domain | Tables | Purpose |
