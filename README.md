@@ -1,4 +1,4 @@
-# Culture Quest Lite — Back-End
+<img width="2762" height="3211" alt="ERD-Physical_v2 drawio" src="https://github.com/user-attachments/assets/f9423133-87a6-457e-880c-132e929eae0f" /># Culture Quest Lite — Back-End
 
 REST API for a gamified cultural exploration platform. Users follow curated routes around cultural hotspots, check in at real locations to earn points and level up, share stories and posts, and redeem rewards from partner businesses. Partners run vouchers and subscriptions; curators moderate submitted content.
 
@@ -86,6 +86,9 @@ PostgreSQL with the PostGIS extension, **39 tables** grouped by domain.
 
 [![Physical ERD](docs/erd.png)
 ](https://app.diagrams.net/#G17i2JYB1rzHuXSxJSVlbu26fRJLC2Lqxe#%7B%22pageId%22%3A%22u6paaT1F_XTcOeAZGZjl%22%7D)
+
+![Uploading ERD-Physical_v2.drawio.png…]()
+
 ### Tables by domain
 
 | Domain | Tables | Purpose |
