@@ -87,8 +87,6 @@ PostgreSQL with the PostGIS extension, **39 tables** grouped by domain.
 [![Physical ERD](docs/erd.png)
 ](https://app.diagrams.net/#G17i2JYB1rzHuXSxJSVlbu26fRJLC2Lqxe#%7B%22pageId%22%3A%22u6paaT1F_XTcOeAZGZjl%22%7D)
 
-![Uploading ERD-Physical_v2.drawio.png…]()
-
 ### Tables by domain
 
 | Domain | Tables | Purpose |
